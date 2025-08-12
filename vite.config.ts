@@ -11,4 +11,7 @@ export default defineConfig({
 			'@': path.resolve(__dirname, './src'),
 		},
 	},
+	build: {
+		assetsInlineLimit: 4096, // < 4KB bo'lsa inline bo'ladi
+	},
 })

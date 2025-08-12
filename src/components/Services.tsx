@@ -16,34 +16,34 @@ const Services = () => {
 				<div className='grid grid-cols-12 lg:grid-cols-7 gap-8 '>
 					<ServiceCard
 						title='Ilmiy Ishlar'
-						url='/images/service-1.png'
+						url='/images/service-1.svg'
 						className='col-span-12 md:col-span-6 lg:col-span-2'
 					/>
 					<ServiceCard
 						title='3D moddellar va Interier dizaynlar'
-						url='/images/service-5.png'
+						url='/images/service-5.svg'
 						className='col-span-12 md:col-span-6 lg:col-span-2'
 					/>
 					<ServiceCard
 						title='Dizayn Shablonlari'
-						url='/images/service-4.png'
+						url='/images/service-4.svg'
 						className='col-span-12   lg:col-span-3'
 					/>
 				</div>
 				<div className='grid grid-cols-12 lg:grid-cols-7 gap-8 '>
 					<ServiceCard
 						title='Veb Saytlar'
-						url='/images/service-2.jpg'
+						url='/images/service-2.svg'
 						className='col-span-12   lg:col-span-3'
 					/>
 					<ServiceCard
 						title='Ilmiy Ishlar'
-						url='/images/service-3.png'
+						url='/images/service-3.svg'
 						className='col-span-12 md:col-span-6 lg:col-span-2'
 					/>
 					<ServiceCard
 						title='3D moddellar va Interier dizaynlar'
-						url='/images/service-1.png'
+						url='/images/service-1.svg'
 						className='col-span-12 md:col-span-6 lg:col-span-2'
 					/>
 				</div>
@@ -161,7 +161,10 @@ const Services = () => {
 						className='rounded-lg shadow-xl/5 overflow-hidden col-span-12 lg:col-span-6 xl:col-span-4'
 					>
 						<img src={item.imgUrl} alt={item.title} className='w-full h-[220px] object-cover' />
-						<Link to={'/'} className='bg-white p-4 h-[80px] relative flex items-center justify-between'>
+						<Link
+							to={'/'}
+							className='bg-white p-4 h-[80px] relative flex items-center justify-between'
+						>
 							<item.icon className='absolute left-4 -top-4 size-8 bg-greenPrimary text-white rounded-md p-1' />
 							<h2 className='text-xl font-semibold text-black'>{item.title}</h2>
 							<ArrowRight className='text-greenPrimary text-2xl' />

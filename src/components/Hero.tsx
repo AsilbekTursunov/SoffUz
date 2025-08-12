@@ -27,7 +27,9 @@ const Hero = () => {
 									placeholder='Izlayotgan mahsulotingizni toping...'
 									className='flex-1 outline-none text-sm lg:text-xl font-light text-neutral-500'
 								/>
-								<Button className='font-medium' btn='primary'>Izlash</Button>
+								<Button className='font-medium' btn='primary'>
+									Izlash
+								</Button>
 							</div>
 						</div>
 						<div className='flex font-normal flex-wrap gap-2 items-center'>
@@ -42,11 +44,11 @@ const Hero = () => {
 					<div className='hidden lg:block lg:col-span-2 place-content-center'>
 						<div className='w-full grid grid-cols-2 gap-3 '>
 							<div className='col-span-1 relative place-content-center '>
-								<img src='/images/hero-2.png' alt='hero-2-image' className='h-[400px]' />
+								<img src='/images/hero-2.svg' alt='hero-2-image' className='h-[400px]' />
 								<span className='absolute  size-20 rounded-full bg-greenPrimary -right-4 -top-6' />
 							</div>
 							<div className='col-span-1 relative place-content-center '>
-								<img src='/images/hero-1.png' alt='hero-1-image' className='h-[500px]' />
+								<img src='/images/hero-1.svg' alt='hero-1-image' className='h-[500px]' />
 								<span className='absolute  size-14 rounded-full bg-greenPrimary -left-12 bottom-6' />
 							</div>
 						</div>
